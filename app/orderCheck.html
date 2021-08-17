@@ -5,27 +5,163 @@ engine: ejs
 current: orderCheck.html
 ---
 
-<section class="container mt-5">
+<section class="container my-7">
   <div class="row">
-    <div class="col-md-8">
-      <!-- 購物進度條 -->
+    <div class="col-lg-8">
+      <!-- 進度條 -->
       <div class="position-relative">
         <div class="progress" style="height: 2px;">
           <div class="progress-bar bg-info" role="progressbar" style="width: 100%;" aria-valuenow="50"></div>
         </div>
         <div class="position-absolute top-0 start-10 translate-middle bg-info rounded-pill vertical-middle"
           style="width: .5rem; height: .5rem;"></div>
-        <p class="position-absolute top-0 start-10 translate-middle mt-4 pt-2">確認訂單</p>
-        <div class="position-absolute top-0 start-35 translate-middle bg-white border border-info rounded-pill  vertical-middle"
+        <p class="position-absolute top-0 start-10 translate-middle mt-4 pt-2 fw-bold">確認訂單</p>
+        <div
+          class="position-absolute top-0 start-35 translate-middle bg-white border border-info rounded-pill  vertical-middle"
           style="width: .5rem; height: .5rem;"></div>
         <p class="position-absolute top-0 start-35 translate-middle mt-4 pt-2">訂購資訊</p>
-        <div class="position-absolute top-0 start-65 translate-middle bg-white border border-info rounded-pill  vertical-middle" 
+        <div
+          class="position-absolute top-0 start-65 translate-middle bg-white border border-info rounded-pill  vertical-middle"
           style="width: .5rem; height: .5rem;"></div>
         <p class="position-absolute top-0 start-65 translate-middle text-nowrap mt-4 pt-2">付款資訊</p>
-        <div class="position-absolute top-0 start-90 translate-middle bg-white border border-info rounded-pill  vertical-middle" 
+        <div
+          class="position-absolute top-0 start-90 translate-middle bg-white border border-info rounded-pill  vertical-middle"
           style="width: .5rem; height: .5rem;"></div>
         <p class="position-absolute top-0 start-90 translate-middle text-nowrap mt-4 pt-2">完成訂購</p>
       </div>
+    </div>
+    <div class="col-lg-8 vh-pad-100 mt-11">
+      <ul class="list-unstyled orderCard">
+        <li class="row align-items-md-center orderCard__item">
+          <img src="./assets/images/product1.jpg" alt="product1" class="orderCard__img col-md-3 col-6 img-fluid">
+          <ul class="col-md-9 col-6 list-unstyled d-flex align-items-md-center justify-content-between">
+            <li class="me-md-9 d-flex flex-column flex-grow-1 flex-md-grow-0">
+              <h5 class="h6 mb-1 fw-bold d-flex align-items-center">
+                2020 台味設計展
+                <button type="button" class="btn-close ms-auto d-md-none" aria-label="Close"></button>
+              </h5>
+              <p class="fs-6 mb-1">01 JUN — 31 OCT</p>
+              <span class="text-muted d-flex align-items-center mt-auto">
+                全票
+                <span class="mb-0 text-dark fs-5 fw-bold d-md-none ps-2">
+                  1
+                </span>
+                <span class="ms-auto text-dark fs-5 fw-bold d-md-none">NT$350</span>
+              </span>
+            </li>
+            <li class="me-md-56 d-none d-md-block">
+              <h5 class="fw-bold">NT$350</h5>
+            </li>
+            <li class="d-none d-md-block">
+              <div class="d-flex align-items-center">
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    remove
+                  </span>
+                </a>
+                <p class="px-4 mb-2 fw-bold fs-5 lh-30">01</p>
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    add
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="ms-auto d-none d-md-block">
+              <button type="button" class="btn-close" aria-label="Close"></button>
+            </li>
+          </ul>
+        </li>
+        <li class="row align-items-md-center orderCard__item">
+          <img src="./assets/images/product2.jpg" alt="product1" class="orderCard__img col-md-3 col-6 img-fluid">
+          <ul class="col-md-9 col-6 list-unstyled d-flex align-items-md-center justify-content-between">
+            <li class="me-md-9 d-flex flex-column flex-grow-1 flex-md-grow-0">
+              <h5 class="h6 mb-1 fw-bold d-flex align-items-center">
+                No.22 線上設計展
+                <button type="button" class="btn-close ms-auto d-md-none" aria-label="Close"></button>
+              </h5>
+              <p class="fs-6 mb-1">01 JUN — 31 OCT</p>
+              <span class="text-muted d-flex align-items-center mt-auto">
+                全票
+                <span class="mb-0 text-dark fs-5 fw-bold d-md-none ps-2">
+                  1
+                </span>
+                <span class="ms-auto text-dark fs-5 fw-bold d-md-none">NT$350</span>
+              </span>
+            </li>
+            <li class="me-md-56 d-none d-md-block">
+              <h5 class="fw-bold">NT$350</h5>
+            </li>
+            <li class="d-none d-md-block">
+              <div class="d-flex align-items-center">
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    remove
+                  </span>
+                </a>
+                <p class="px-4 mb-2 fw-bold fs-5 lh-30">01</p>
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    add
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="ms-auto d-none d-md-block">
+              <button type="button" class="btn-close" aria-label="Close"></button>
+            </li>
+          </ul>
+        </li>
+        <li class="row align-items-md-center orderCard__item">
+          <img src="./assets/images/product3.jpg" alt="product1" class="orderCard__img col-md-3 col-6 img-fluid">
+          <ul class="col-md-9 col-6 list-unstyled d-flex align-items-md-center justify-content-between">
+            <li class="me-md-9 d-flex flex-column flex-grow-1 flex-md-grow-0">
+              <h5 class="h6 mb-1 fw-bold d-flex align-items-center">
+                高雄設計節
+                <button type="button" class="btn-close ms-auto d-md-none" aria-label="Close"></button>
+              </h5>
+              <p class="fs-6 mb-1">01 JUN — 31 OCT</p>
+              <span class="text-muted d-flex align-items-center mt-auto">
+                全票
+                <span class="mb-0 text-dark fs-5 fw-bold d-md-none ps-2">
+                  1
+                </span>
+                <span class="ms-auto text-dark fs-5 fw-bold d-md-none">NT$350</span>
+              </span>
+            </li>
+            <li class="me-md-56 d-none d-md-block">
+              <h5 class="fw-bold">NT$350</h5>
+            </li>
+            <li class="d-none d-md-block">
+              <div class="d-flex align-items-center">
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    remove
+                  </span>
+                </a>
+                <p class="px-4 mb-2 fw-bold fs-5 lh-30">01</p>
+                <a href="#" class="link-dark">
+                  <span class="material-icons">
+                    add
+                  </span>
+                </a>
+              </div>
+            </li>
+            <li class="ms-auto d-none d-md-block">
+              <button type="button" class="btn-close" aria-label="Close"></button>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="col-md-4 mt-auto ms-auto">
+      <h5 class="d-flex align-items-center fw-bold mb-4">
+        小計
+        <span class="ms-auto">NT$1050</span>
+      </h5>
+      <a href="orderInfo.html" class="btn btn-info w-100 py-3">
+        下一步
+      </a>
     </div>
   </div>
 </section>
